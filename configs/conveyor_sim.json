@@ -1,0 +1,12 @@
+{
+  "corners": [[150, 236], [858, 158], [934, 318], [52, 428]],
+  "belt_length_mm": 2400,
+  "belt_width_mm": 600,
+  "count_line_mm": 1440,
+  "mm_per_px": 2.0,
+  "min_object_mm": 70,
+  "stop_speed_mm_s": 12,
+  "detect_thresh": 16,
+  "edge_margin_mm": 25,
+  "extra": {}
+}
